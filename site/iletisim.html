@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>CountryBook - İletişim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-area" style="text-align: center; padding-top: 10px;">
+                        <h1 style="margin:0;">CountryBook 🌍</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Ülkeler ▼</a>
+                    <div class="dropdown-content">
+                        <a href="#">Asya</a>
+                        <a href="#">Avrupa</a>
+                        <a href="#">Afrika</a>
+                        <a href="#">Kuzey Amerika</a>
+                        <a href="#">Güney Amerika</a>
+                        <a href="#">Okyanusya</a>
+                        <a href="#">Antarktika</a>
+                    </div>
+                </li>
+                <li><a href="listeler.html">Listeler</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="hakkinda.html">Hakkında</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Bana Ulaşın!</h2>
+        <p>E-posta Adresim: omer.byrkk16@gmail.com</p>
+        <div class="form-container">
+            <form id="iletisimFormu" onsubmit="mesajGonder(event)">
+                <label for="isim">Ad:</label>
+                <input type="text" id="isim" name="isim" required placeholder="Adınızı giriniz...">
+                <label for="soyisim">Soyad:</label>
+                <input type="text" id="soyisim" name="soyisim" required placeholder="Soyadınızı giriniz...">
+                <label for="email">E-posta:</label>
+                <input type="email" name="email" id="email" required placeholder="ornek@email.com">
+                <label for="mesaj">Mesaj:</label>
+                <textarea name="mesaj" id="mesaj" rows="5" required placeholder="Mesajınızı giriniz..."></textarea>
+                <button type="submit">Gönder</button>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-container">
+
+            <div class="footer-section">
+                <h4>CountryBook 🌍</h4>
+                <p>Dünya ülkelerini, kültürlerini ve güzelliklerini öğrenmek için oluşturulmuş bir rehber sitesidir.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Hızlı Menü</h4>
+                <a href="index.html">Ana Sayfa</a>
+                <a href="galeri.html">Resim Galerisi</a>
+                <a href="iletisim.html">Bana Ulaşın</a>
+                <a href="hakkinda.html">Hakkımda</a>
+            </div>
+            <div class="footer-section">
+                <h4>İletişim</h4>
+                <p>info@countrybook.com</p>
+                <p>📍 Ankara, Türkiye</p>
+                <div style="margin-top: 10px;">
+                    <a href="https://www.instagram.com/omer.byrkkk/" target="_blank" style="display:inline; margin:0 5px;">Instagram</a>
+                    <a href="https://x.com/craxhyy" target="_blank" style="display:inline; margin:0 5px;">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 CountryBook - Tüm Hakları Saklıdır. | Tasarım: Ömer Bayrak
+        </div>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
